@@ -1,0 +1,16 @@
+{
+    "DESIGN_NAME": "Alu_8bit",
+    "VERILOG_FILES": [
+        "dir::../rtl/Alu_8bit.v",
+        "dir::../rtl/arithmetic_unit.v",
+        "dir::../rtl/logic_unit.v",
+        "dir::../rtl/shift_rotate_unit.v",
+        "dir::../rtl/compare_unit.v",
+        "dir::../rtl/flag_generator.v"
+    ],
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10.0,
+    "FP_PDN_MULTILAYER": false,
+    "FP_CORE_UTIL": 60,
+    "PL_TARGET_DENSITY_PCT": 70
+}

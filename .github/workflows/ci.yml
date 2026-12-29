@@ -1,0 +1,25 @@
+name: RTL Simulation & Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  simulate:
+    name: Icarus Verilog Simulation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+
+      - name: Compile and run self-checking testbench
+        run: |
+          iverilog -g2012 -o alu_sim.out rtl/*.v tb/tb_alu_8bit.v
+          vvp alu_sim.out | tee sim.log
+          grep -q "ALL TESTS PASSED" sim.log
+          grep -q "FAIL             : 0" sim.log

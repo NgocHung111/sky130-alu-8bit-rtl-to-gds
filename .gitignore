@@ -1,0 +1,33 @@
+# Simulation outputs
+*.out
+*.vcd
+*.wlf
+*.log
+sim/
+work/
+transcript
+
+# OpenLane run directories (keep committed signoff artifacts under results/)
+openlane/runs/
+runs/
+
+# Quartus / ModelSim temporary files
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+*.jdi
+*.sof
+*.sld
+
+# Large vendor PDK simulation models
+sky130_fd_sc_hd.v
+primitives.v
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
