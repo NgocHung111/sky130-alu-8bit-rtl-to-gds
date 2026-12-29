@@ -1,5 +1,10 @@
 # 8-Bit ALU — RTL-to-GDSII Implementation (Sky130 / OpenLane 2)
 
+[![RTL Simulation](https://github.com/NgocHung111/sky130-alu-8bit-rtl-to-gds/actions/workflows/ci.yml/badge.svg)](https://github.com/NgocHung111/sky130-alu-8bit-rtl-to-gds/actions/workflows/ci.yml)
+![PDK](https://img.shields.io/badge/PDK-Sky130-blue)
+![Flow](https://img.shields.io/badge/Flow-OpenLane%202-success)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
 Modular 8-bit Arithmetic Logic Unit (ALU) designed in Verilog HDL, verified with a self-checking testbench (22/22 test cases passing), and taken through a complete **RTL-to-GDSII ASIC flow** using **OpenLane 2** on the **SkyWater 130 nm (`sky130_fd_sc_hd`)** PDK.
 
 <p align="center">
@@ -214,7 +219,7 @@ sky130-alu-8bit-rtl-to-gds/
 ### Run RTL Simulation (Icarus Verilog)
 
 ```bash
-git clone https://github.com/<your-username>/sky130-alu-8bit-rtl-to-gds.git
+git clone https://github.com/NgocHung111/sky130-alu-8bit-rtl-to-gds.git
 cd sky130-alu-8bit-rtl-to-gds
 make sim          # Compile & run 22 self-checking test cases
 make wave         # Open dump.vcd in GTKWave (optional)
